@@ -1,0 +1,14 @@
+team_id,team_name,institute,domain,member_name,email,phone,is_leader,registration_status
+DEMO-001,Vector Foundry,Example Institute A,EdTech,Participant A1,a1@example.invalid,+990000000001,yes,Complete
+DEMO-001,Vector Foundry,Example Institute A,EdTech,Participant A2,a2@example.invalid,+990000000002,no,Complete
+DEMO-001,Vector Foundry,Example Institute A,EdTech,Participant A3,a3@example.invalid,+990000000003,no,Complete
+DEMO-002,Field Signals,Example Institute B,Agritech,Participant B1,b1@example.invalid,+990000000004,yes,Complete
+DEMO-002,Field Signals,Example Institute B,Agritech,Participant B2,b2@example.invalid,+990000000005,no,Complete
+DEMO-003,Health Circuit,Example Institute C,Healthcare,Participant C1,c1@example.invalid,+990000000006,yes,Complete
+DEMO-003,Health Circuit,Example Institute C,Healthcare,Participant C2,c2@example.invalid,+990000000007,no,Complete
+DEMO-004,Ledger Crew,Example Institute D,FinTech,Participant D1,d1@example.invalid,+990000000008,yes,Complete
+DEMO-004,Ledger Crew,Example Institute D,FinTech,Participant D2,d2@example.invalid,+990000000009,no,Incomplete
+DEMO-005,Learning Lab,Example Institute E,EdTech,Participant E1,e1@example.invalid,+990000000010,yes,Complete
+DEMO-005,Learning Lab,Example Institute E,EdTech,Participant E2,e2@example.invalid,+990000000011,no,Complete
+DEMO-006,Data Garden,Example Institute F,Agritech,Participant F1,f1@example.invalid,+990000000012,yes,Complete
+DEMO-006,Data Garden,Example Institute F,Agritech,Participant F2,f2@example.invalid,+990000000013,no,Complete

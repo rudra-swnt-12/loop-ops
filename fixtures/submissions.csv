@@ -1,0 +1,7 @@
+team_id,team_name,domain,submission_status,submission_title,pdf_url,pptx_url
+DEMO-001,Vector Foundry,EdTech,Submitted,"Adaptive study tool, accessibility first",https://example.invalid/demo-001.pdf,
+DEMO-002,Field Signals,Agritech,Submitted,Field sensor dashboard,,https://example.invalid/demo-002.pptx
+DEMO-003,Health Circuit,Healthcare,Submitted,Appointment queue planner,https://example.invalid/demo-003.pdf,
+DEMO-004,Ledger Crew,FinTech,Draft,Simple budgeting app,,
+DEMO-005,Learning Lab,FinTech,Submitted,Learning planner,https://example.invalid/demo-005.pdf,
+DEMO-006,Data Garden,Agritech,Submitted,Soil reporting workflow,https://example.invalid/demo-006.pdf,https://example.invalid/demo-006.pptx

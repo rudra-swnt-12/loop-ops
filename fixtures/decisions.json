@@ -1,0 +1,7 @@
+{
+  "DEMO-001":{"shortlist":"Yes","evaluation":"Selected","payment":"Paid"},
+  "DEMO-002":{"shortlist":"Yes","evaluation":"Selected","payment":"Pending"},
+  "DEMO-003":{"shortlist":"Yes","evaluation":"Waitlist","waitlist":"Waitlist","payment":"Pending"},
+  "DEMO-005":{"shortlist":"Yes","evaluation":"Pending","payment":"Pending"},
+  "DEMO-006":{"shortlist":"Yes","evaluation":"Not Selected","payment":"Pending"}
+}

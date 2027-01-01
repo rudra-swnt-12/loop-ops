@@ -1,0 +1,13 @@
+{
+  "roster":[
+    {"id":"ORG-01","name":"Organiser 01","department":"EXTC","roles":["Core Team"]},
+    {"id":"ORG-02","name":"Organiser 02","department":"Comps","roles":["Technical"]},
+    {"id":"ORG-03","name":"Organiser 03","department":"IT","roles":["Digital","Social Media"]},
+    {"id":"ORG-04","name":"Organiser 04","department":"IS","roles":["Management Team"]}
+  ],
+  "digital":[{"task":"Participant ID card","status":"Completed"},{"task":"Certificate artwork","status":"Pending"},{"task":"","status":""}],
+  "social":[{"task":"Registration announcement","status":"Posted"},{"task":"Sponsor announcement","status":"Pending"}],
+  "judges":[{"name":"Reviewer 01","role":"Judge & Mentor","stage":"Both"},{"name":"Reviewer 02","role":"Judge","stage":"Online Evaluation"}],
+  "visits":[{"college":"Example College A","date":"2030-01-02"},{"college":"Example College A","date":"2030-01-09"},{"college":"Example College B","date":"2030-01-11"}],
+  "rooms":[{"room":"A101","type":"Main Room","capacity":30},{"room":"B202","type":"Reserve Room","capacity":20},{"room":"A101","type":"Main Room","capacity":30}]
+}

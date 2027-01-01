@@ -1,0 +1,9 @@
+[
+  {"id":"EV-01","title":"Registration","from":14,"to":17,"columns":["Main Event"]},
+  {"id":"EV-02","title":"Opening preparation","from":15,"to":17,"columns":["Activity/Event 1"]},
+  {"id":"EV-03","title":"Opening ceremony","from":17,"to":19,"columns":["Main Event"]},
+  {"id":"EV-04","title":"Mentor briefing","from":23,"to":25,"columns":["Mentoring Sessions","Judging Rounds"]},
+  {"id":"EV-05","title":"Lunch","from":24,"to":27,"columns":["Food"]},
+  {"id":"EV-06","title":"Midnight activities","from":47,"to":51,"columns":["Activity/Event 1"]},
+  {"id":"EV-07","title":"Judging round 2","from":72,"to":77,"columns":["Judging Rounds"]}
+]

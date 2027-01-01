@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.clasp.json
+.clasprc.json
+*.sqlite*
+*.log
+private/
+exports/
+data-real/
+.DS_Store
