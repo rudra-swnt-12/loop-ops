@@ -8,7 +8,8 @@
     "demo": "node tools/demo.js",
     "build:gas": "node tools/build-gas.js",
     "check": "npm test && npm run demo && npm run build:gas && node tools/render-preview.js",
-    "demo:spec": "node tools/build-demo-spec.js"
+    "demo:spec": "node tools/build-demo-spec.js",
+    "benchmark": "node tools/benchmark.js"
   },
   "engines": {
     "node": ">=20"

@@ -64,6 +64,14 @@ A private, synthetic, native Google Sheets demo was created and tested separatel
 
 See [the verified demo walkthrough and reproducible Sheets specification](docs/demo-workbook.md). Generate the batch specification with `node tools/build-demo-spec.js > demo-spec.json`. The owner-review link is intentionally kept out of the repository; it can be shared separately.
 
+## Synthetic performance benchmark
+
+The portable engine was measured on synthetic workloads of 1,000 and 5,000 teams (3,999 and 19,999 participants). In the captured 5,000-team run, median CSV parsing was **273 ms**, pipeline reconciliation **64 ms**, and reversed-row resync **77 ms**. The benchmark confirmed exact expected counts, retention of Team ID decisions and duplicate-free archive plans.
+
+[Benchmark methodology, median/P95 results and limitations](docs/benchmark.md) · [Raw sample data](docs/benchmark-results.json)
+
+Run `npm run benchmark` to reproduce locally. These are single-process in-memory timings, not Google Sheets / Apps Script end-to-end latency or actual event figures.
+
 ## Structure
 
 ```text
