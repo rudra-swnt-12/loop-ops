@@ -58,6 +58,12 @@ The included fixture yields 6 registered teams, 13 participants, 5 complete regi
 
 This adapter is a starter interface; the checked-in core is tested locally. Google-hosted runtime behavior must be smoke-tested in a disposable sandbox before deployment. The original deployment separates intake, registration and evaluation workbooks; the reference uses a single disposable workbook for ease of review.
 
+## Interactive Google Sheets demo
+
+A private, synthetic, native Google Sheets demo was created and tested separately from the live LOOP workbooks. It exposes 17 tabs, native dropdowns and formula-driven registration, evaluation, finalist, email-preview, archive-plan, organizer and timeline views. No Apps Script authorization or external sender is needed in this formula-based demo.
+
+See [the verified demo walkthrough and reproducible Sheets specification](docs/demo-workbook.md). Generate the batch specification with `node tools/build-demo-spec.js > demo-spec.json`. The owner-review link is intentionally kept out of the repository; it can be shared separately.
+
 ## Structure
 
 ```text

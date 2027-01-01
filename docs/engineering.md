@@ -60,3 +60,7 @@ Before live delivery: configured sender must match the active account, sending m
 ## Known limitations
 
 No production migration, load benchmark, hosted Apps Script verification, outbound mail integration test, live file download, payment gateway integration or access-control/security audit was performed in this public candidate. The Node tests verify deterministic workflow behaviors with mocks. The provided UI is illustrative and not intended as a direct replacement for the live sheets.
+
+## Formula demo verification
+
+A new, private Google Sheet with synthetic records was built and tested using native formulas and dropdowns. It is distinct from the Apps Script sandbox adapter and the real operational workbooks. See [the verified interactive demo](demo-workbook.md) for the actual formula checks and instructions. The Apps Script adapter itself has not been deployed or tested against production.
