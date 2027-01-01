@@ -72,6 +72,10 @@ The portable engine was measured on synthetic workloads of 1,000 and 5,000 teams
 
 Run `npm run benchmark` to reproduce locally. These are single-process in-memory timings, not Google Sheets / Apps Script end-to-end latency or actual event figures.
 
+## Engineering case study
+
+Read the [engineering case study](docs/case-study.md) for the reasoning behind Team ID identity, independently stored decisions, the payment gate, reviewed email digests, uncertain-attempt handling and half-hour timeline collision safeguards.
+
 ## Structure
 
 ```text
